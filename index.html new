@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Guru Refrigeration </title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>
+            Guru Refrigeration  </h1>
+        <hr>
+
+        <h2>Your Trusted Partner for All Colling Solutions </br>
+            24/7 Call on - &#128222; 91985531680 </br>
+            Only in Amritsar </h2>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        
+    </nav>
+    <!-- Home Section -->
+    <div id="home">
+
+        <h2>Keeping Your Cool, Always</h2>
+        <h2> Install and Services <br>
+
+
+            <br> we provide best-in-class services in Amritsar
+        </h2>
+        <img src=" https://www.phoenixacservice.in/wp-content/uploads/2018/12/ac-uninstallation-and-installation-charges-in-hyderabad-1024x585.jpg">
+    </div>
+
+
+
+
+
+    <!-- services Section -->
+
+    <div id="services">
+        <h2> Our Services :-- </h2>
+      <p>  <ol>
+       <li> Ac installation ac dismental</li>
+       <li>window and split ac gas charging </li>     
+    <li> Advanced copper pipeing for ac </li>
+     <li> Ac falut finding ,parts replacement</li>
+     <li> Ro installation and repair</li>
+     <li> Gesyer installation and repair</li>
+       <li> freeze repair  </li>
+       <li> Deep freezer repair  </li>
+     <li> Washing machine repair </li>
+     
+        </ol> </p> 
+        <img
+            src=" https://www.airexperts.in/wp-content/uploads/2024/03/ac-installation.webp">
+    </div>
+
+    <!-- install Section -->
+    <div id="install">
+        <h2>Installation & Maintenance :--</h2>
+        <p>Expert installation and regular maintenance services for
+            efficient performance.<br>
+            You can find all categories of AC services at any time and place within the low AC service charges.<br>
+            We help you with all the AC-related issues by proving all brands of air conditioners installation
+            <br> Service, and repair with their assured preventive AC service experience. <br>
+            you can find all categories of AC services at any time and place within the low AC service charges.<br>
+            We help you with all the AC-related issues by proving all brands of air conditioners.<br>
+            Installation, service, and repair with their assured preventive AC service experience.
+            <img src="https://inderjitairconditioner.in/wp-content/uploads/2024/10/installing-copper-pipe.jpg ">
+
+
+            Professional installation of all types of air conditioners.
+            .Reliable and secure pipe installation for optimal AC performance. Timely Service We understand the
+            importance of time, which is why we ensure quick response and efficient service to minimize disruptions.
+
+            Professional installation of all types of air conditioners.
+            Any enquari call:- &#128222 9855357531
+         </p>
+
+         <button onclick="pipe()"> copper-pipe</button> <br>
+        </div>
+        
+        </div>
+    
+        <!-- gas fillig Section :-->
+        <div id="filling">
+            <h2> Gas filling :-- </h2> 
+           <p> First, check the compressor.
+            Connect valve on the compressor process tube.
+            Fill Gas according to air conditioner.
+            Check leakage after refill gas.
+            cost-effectively repair services .<br>
+           <img src="https://content.jdmagicbox.com/comp/indore/v1/0731px731.x731.230103162655.s8v1/catalogue/royal-air-conditioning-bhicholi-mardana-indore-ac-repair-and-services-fmt86j6ort.jpg">
+ 
+
+            <button onclick="filling()"> Gas filling </button> </p>
+            <p id="filling"></p>
+
+
+        </div>
+
+        <!-- sprar service Section :-->
+        <div id="spray">
+            <h2>Jet-spray service :-- </h2>
+
+            <p>Applicable for both window & split ACs
+            Advanced Foam-jet cleaning of indoor unit
+            and outdoor unit
+            Jet-spray cleaning of outer unit
+            Final checks & post-service cleaning
+            cost-effectively repair services .
+            <br>
+            <img src=" https://www.sanchismartcare.com/wp-content/uploads/2025/02/5297.jpg">
+            <br>
+
+
+
+            <button onclick="myFun()"> Jet service </button></p>
+            <p id="gfg"></p>
+        </div>
+
+        <!-- fitting Section -->
+        <div id="fitting">
+           <h2> Installation :--</h2> 
+            <p> The installation of the AC and cooling system.
+                If the installment is done precisely your vantilation system will give ideal cooling. yet if it is not
+                done correctly
+                you won't get the inapropriate cooling impact. A poor installation additionally prompts. Visit for
+                maintenance issue. A few components need to be considerd amid the installation air conditioner.
+                <img src="https://www.socool.sg/wp-content/uploads/2024/12/installing-copper-pipe.jpg ">
+                <br>
+            
+                <button onclick="instal()"> Installation</button> </p>
+                <p id="instal"></p>   </div>
+            
+        
+        
+
+            <div id="link">
+             
+                 <a href="#home">Home</a><br>
+                 <a href="#services">Services</a><br>
+                 <a href="#contact">Contact</a><br>
+        <a href="form.html">Contact Us</a>
+Call 24/7 <br> &#128222; 919855357531  <br>
+    <button id="btn"> contact us</button>
+            </div>
+
+
+<!-- content Section -->
+        
+
+            <div id="contact">
+
+            <p> Guru Refrigection
+                <br>
+                Call - &#128222; 919855357531
+                <br>
+                Mail to us for more enquari <br>
+                Send to :-- @gmail.com <br>
+
+               
+                All type of refrigeration works<br>
+               </p>
+
+            </div>
+
+
+
+
+
+
+            <!-- Footer -->
+
+             <div id="footer">
+                <h4>&copy;  Guru Refrigeration | All Rights Reserved 
+            
+                </h4>
+             </div>
+            
+
+
+
+
+
+
+<script src="js"></script>
+
+
+</body>
+
+</html>
